@@ -1,0 +1,1 @@
+{"id": "t1080r0", "from_name": "bbox", "to_name": "image", "image_rotation": 0, "origin": "prediction", "type": "rectanglelabels", "original_width": 300, "original_height": 247, "value": {"x": 23.113333333333333, "y": 33.797570850202426, "width": 2.37, "height": 1.45748987854251, "rotation": 0, "rectanglelabels": ["Penalty Marks"]}}

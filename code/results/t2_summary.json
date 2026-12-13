@@ -1,0 +1,69 @@
+{
+ "batch_stats": {
+  "batch_images": 50,
+  "labelled_images": 50,
+  "objects": 244,
+  "objects_per_image": 4.88,
+  "images_without_objects": 5,
+  "per_class": {
+   "Ball": 25,
+   "Goalpost": 18,
+   "Robot": 22,
+   "L-Intersection": 67,
+   "Penalty-Mark": 59,
+   "T-Intersection": 25,
+   "X-Intersection": 28
+  },
+  "score_mean": 0.972411475409836
+ },
+ "manual_comparison": {
+  "tasks": [
+   1,
+   4901,
+   4902
+  ],
+  "tp": 3,
+  "n_pred": 14,
+  "n_gt": 25,
+  "precision": 0.21428571428571427,
+  "recall": 0.12,
+  "f1": 0.15384615384615383,
+  "per_class": {
+   "Ball": {
+    "tp": 1,
+    "n_pred": 2,
+    "n_gt": 1
+   },
+   "Goalpost": {
+    "tp": 0,
+    "n_pred": 1,
+    "n_gt": 4
+   },
+   "Robot": {
+    "tp": 0,
+    "n_pred": 1,
+    "n_gt": 0
+   },
+   "L-Intersection": {
+    "tp": 0,
+    "n_pred": 3,
+    "n_gt": 8
+   },
+   "Penalty-Mark": {
+    "tp": 0,
+    "n_pred": 2,
+    "n_gt": 2
+   },
+   "T-Intersection": {
+    "tp": 2,
+    "n_pred": 4,
+    "n_gt": 10
+   },
+   "X-Intersection": {
+    "tp": 0,
+    "n_pred": 1,
+    "n_gt": 0
+   }
+  }
+ }
+}

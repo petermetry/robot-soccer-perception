@@ -1,0 +1,17 @@
+# datasets and generated outputs (not versioned)
+data/
+out/
+code/t2_batch/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# LaTeX build files
+*.aux
+*.log
+*.fls
+*.fdb_latexmk
+*.out
+*.toc

@@ -1,0 +1,92 @@
+{
+ "0.5": {
+  "tp": 11,
+  "n_pred": 37,
+  "n_gt": 75,
+  "precision": 0.2972972972972973,
+  "recall": 0.14666666666666667,
+  "f1": 0.19642857142857145,
+  "per_class": {
+   "Ball": {
+    "tp": 1,
+    "n_pred": 5,
+    "n_gt": 2
+   },
+   "Goalpost": {
+    "tp": 2,
+    "n_pred": 4,
+    "n_gt": 10
+   },
+   "Robot": {
+    "tp": 0,
+    "n_pred": 1,
+    "n_gt": 3
+   },
+   "L-Intersection": {
+    "tp": 1,
+    "n_pred": 6,
+    "n_gt": 21
+   },
+   "Penalty-Mark": {
+    "tp": 1,
+    "n_pred": 12,
+    "n_gt": 2
+   },
+   "T-Intersection": {
+    "tp": 6,
+    "n_pred": 6,
+    "n_gt": 37
+   },
+   "X-Intersection": {
+    "tp": 0,
+    "n_pred": 3,
+    "n_gt": 0
+   }
+  }
+ },
+ "0.3": {
+  "tp": 13,
+  "n_pred": 37,
+  "n_gt": 75,
+  "precision": 0.35135135135135137,
+  "recall": 0.17333333333333334,
+  "f1": 0.23214285714285718,
+  "per_class": {
+   "Ball": {
+    "tp": 1,
+    "n_pred": 5,
+    "n_gt": 2
+   },
+   "Goalpost": {
+    "tp": 3,
+    "n_pred": 4,
+    "n_gt": 10
+   },
+   "Robot": {
+    "tp": 0,
+    "n_pred": 1,
+    "n_gt": 3
+   },
+   "L-Intersection": {
+    "tp": 2,
+    "n_pred": 6,
+    "n_gt": 21
+   },
+   "Penalty-Mark": {
+    "tp": 1,
+    "n_pred": 12,
+    "n_gt": 2
+   },
+   "T-Intersection": {
+    "tp": 6,
+    "n_pred": 6,
+    "n_gt": 37
+   },
+   "X-Intersection": {
+    "tp": 0,
+    "n_pred": 3,
+    "n_gt": 0
+   }
+  }
+ }
+}

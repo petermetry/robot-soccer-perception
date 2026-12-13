@@ -1,0 +1,2 @@
+{"id": "t1064r0", "from_name": "bbox", "to_name": "image", "image_rotation": 0, "origin": "prediction", "type": "rectanglelabels", "original_width": 300, "original_height": 247, "value": {"x": 0.24666666666666667, "y": 84.64372469635627, "width": 9.1, "height": 14.797570850202428, "rotation": 0, "rectanglelabels": ["Robot"]}}
+{"id": "t1064r0", "from_name": "robot_model", "to_name": "image", "type": "choices", "origin": "prediction", "value": {"x": 0.24666666666666667, "y": 84.64372469635627, "width": 9.1, "height": 14.797570850202428, "rotation": 0, "choices": ["Unknown"]}}

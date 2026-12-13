@@ -1,0 +1,1 @@
+{"id": "t1084r0", "from_name": "bbox", "to_name": "image", "image_rotation": 0, "origin": "prediction", "type": "rectanglelabels", "original_width": 300, "original_height": 247, "value": {"x": 33.39, "y": 12.502024291497976, "width": 4.0, "height": 3.222672064777328, "rotation": 0, "rectanglelabels": ["L-Intersections"]}}
